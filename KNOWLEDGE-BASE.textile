@@ -1,0 +1,6 @@
+BISMILLAH
+***
+Readme.md
+"QURAN":http://www.quran.com
+ * automatic read quaran and make questions? and give answers!
+ 
